@@ -7,3 +7,4 @@
 ![Leaderboard](https://user-images.githubusercontent.com/59834451/218343112-0daf762e-fa72-490d-ac85-9f7006b3a9e4.jpg)
 
 # Storyboard sequence
+![CMPUT301 UI Design](https://user-images.githubusercontent.com/59834451/218344926-49ba492c-b914-4180-a6bc-1063d7b00616.jpg)
