@@ -1,4 +1,12 @@
-| Syntax      | Description |
+| Class: Map| |
 | ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| Responsibilities | Collaborators
+| Diplays QRcodes that other players have scanned | Post
+||User
+||QRCodeDatabase
+||Player
+||PlayerDatabase
+||Map
+
+
+
