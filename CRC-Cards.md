@@ -2,11 +2,11 @@
 | ----------- | ----------- |
 | Responsibilities | Collaborators
 | Diplays QRcodes that other players have scanned | Post
-||User
-||QRCodeDatabase
+| Displays the players current position |User
+| Displays the nearby QRCodes |QRCodeDatabase
 ||Player
 ||PlayerDatabase
-||Map
+||QRGeolocation
 
 | Class: QRCodeDatabase| |
 | ----------- | ----------- |
@@ -87,5 +87,33 @@
 | ----------- | ----------- |
 | Responsibilities | Collaborators
 | Transform the QRCode into a hash | QRCode
+
+| Class: QRGeolocation| |
+| ----------- | ----------- |
+| Responsibilities | Collaborators
+| represents the geolocation of the QRcode | QRCode
+| Send to the QRCodeDatabase| QRCodeDatabase
+
+| Class: QRGeolocation| |
+| ----------- | ----------- |
+| Responsibilities | Collaborators
+| represents the geolocation of the QRcode | QRCode
+| Send to the QRCodeDatabase| QRCodeDatabase
+
+| Class: QRDisplay| |
+| ----------- | ----------- |
+| Responsibilities | Collaborators
+| Creates the viisualization of a QRCode based on hashvalue | QRCode
+
+| Class: Scan| |
+| ----------- | ----------- |
+| Responsibilities | Collaborators
+| Turn the photo of the QRcode into information | QRCode
+|  Provide information to the player  | Player
+
+| Class: TakePhoto| |
+| ----------- | ----------- |
+| Responsibilities | Collaborators
+| Takes a photo of the QRCode | Scan
 
 
