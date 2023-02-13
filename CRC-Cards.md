@@ -1,4 +1,4 @@
-| Class: Map| |
+| Class: Map |
 | ----------- | ----------- |
 | Responsibilities | Collaborators
 | Diplays QRcodes that other players have scanned | Post
