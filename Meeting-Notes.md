@@ -1,5 +1,5 @@
 # 07 Feb 2023
-### Attendees
+**Attendees**
 - [x] @harryz6560
 - [x] @lkaijie
 - [x] @MaxxonTan
@@ -7,15 +7,17 @@
 - [x] @Siddharth-Chhatbar
 - [x] @vtrieu5
 
-### Topics
+**Topics**
 - Overview for project part 2
   - UI mockup and storyboard
   - Converting user story into issues
   - CRC Cards
 - No submission, just post on Github
 
-### Actions
+**Actions**
 - Delegate work for project part 2
 
-### Meeting notes
-None
+**Meeting notes**
+- None
+
+***
