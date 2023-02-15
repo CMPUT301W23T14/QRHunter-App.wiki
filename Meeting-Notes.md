@@ -17,7 +17,28 @@
 **Actions**
 - Delegate work for project part 2
 
+
+***
+
+
+# 14 Feb 2023
+**Attendees**
+- [x] @harryz6560
+- [x] @lkaijie
+- [x] @MaxxonTan
+- [x] @mrbubbleman
+- [x] @Siddharth-Chhatbar
+- [x] @vtrieu5
+
+**Actions**
+- Delegate work for project part 3
+- We should delegate issues before a meeting (if anyone doesn't have tasks)
+
 **Meeting notes**
-- None
+- **Do we need code linter?** No need, android studio kinda has its own. But you can if you want.
+- **What do we need to include for the first half of the project (project part 3)?** It's pretty vague, but basic requirements such as accessing database, scan and store qr codes, see other players, maybe the map as well.
+- **Can we use component libraries from online** Sure if you cite then, there's a forum on eclass.
+- **Is there a general guideline on how many issues (story points) we should be doing per week** Not really, it depends heavily on your team
+- Try to delegate the work before reading week
 
 ***
