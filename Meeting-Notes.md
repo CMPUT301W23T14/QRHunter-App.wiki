@@ -20,7 +20,6 @@
 
 ***
 
-
 # 14 Feb 2023
 **Attendees**
 - [x] @harryz6560
@@ -40,5 +39,24 @@
 - **Can we use component libraries from online** Sure if you cite then, there's a forum on eclass.
 - **Is there a general guideline on how many issues (story points) we should be doing per week** Not really, it depends heavily on your team
 - Try to delegate the work before reading week
+
+***
+
+# 28 FEB 2023
+**Attendees**
+- [x] @harryz6560
+- [x] @lkaijie
+- [x] @MaxxonTan
+- [x] @mrbubbleman
+- [x] @Siddharth-Chhatbar
+- [x] @vtrieu5
+
+**Actions**
+None
+
+**Meeting notes**
+- Talks about project part 2 feedback
+- Normal agile questions
+- **Do we have to implement test cases for functions?** Yes, as much as you can. 
 
 ***
