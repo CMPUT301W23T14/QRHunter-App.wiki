@@ -60,3 +60,20 @@ None
 - **Do we have to implement test cases for functions?** Yes, as much as you can. 
 
 ***
+
+# 07 MAR 2023
+**Attendees**
+- [x] @harryz6560
+- [x] @lkaijie
+- [x] @MaxxonTan
+- [] @mrbubbleman
+- [x] @Siddharth-Chhatbar
+- [x] @vtrieu5
+
+**Actions**
+None
+
+**Meeting notes**
+- **How to cite?** Inline comments - website u find it from, author if possible, the actual code itself
+
+***
