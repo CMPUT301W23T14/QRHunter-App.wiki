@@ -77,3 +77,21 @@ None
 - **How to cite?** Inline comments - website u find it from, author if possible, the actual code itself
 
 ***
+
+# 14 MAR 2023
+**Attendees**
+- [x] @harryz6560
+- [x] @lkaijie
+- [x] @MaxxonTan
+- [x] @mrbubbleman
+- [x] @Siddharth-Chhatbar
+- [x] @vtrieu5
+
+**Actions**
+None
+
+**Meeting notes**
+- Demo the app
+- 
+
+***
