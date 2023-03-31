@@ -91,7 +91,6 @@ None
 None
 
 **Meeting notes**
-- Demo the app
-- 
+- Planning for testing, only one user story left
 
 ***
