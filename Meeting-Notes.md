@@ -108,7 +108,7 @@ None
 None
 
 **Meeting notes**
-- Planning for testing, only one user story left
+- Finished more unit and intent tests and refactoring
 
 ***
 
@@ -125,6 +125,7 @@ None
 None
 
 **Meeting notes**
-- Planning for testing, only one user story left
+- Only one user story left!
+- Need to update UML and intent tests
 
 ***
