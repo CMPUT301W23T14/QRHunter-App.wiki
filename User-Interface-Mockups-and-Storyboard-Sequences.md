@@ -1,4 +1,4 @@
-# Screens and descriptions
+# Screens and descriptions (No change for part 4)
 Link to the Figma [here](https://www.figma.com/file/pGlodIhCfXQ9eHwcs5VKBJ/CMPUT301-UI-Design?node-id=81%3A4959&t=t0LNujLIjulODeZg-1)
 
 ![Group 15](https://user-images.githubusercontent.com/59834451/218592152-0b317f74-f24f-4142-b7e5-83a3d81e0045.jpg)
