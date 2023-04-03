@@ -94,3 +94,37 @@ None
 - Planning for testing, only one user story left
 
 ***
+
+# 21 MAR 2023
+**Attendees**
+- [x] @harryz6560
+- [x] @lkaijie
+- [x] @MaxxonTan
+- [x] @mrbubbleman
+- [x] @Siddharth-Chhatbar
+- [x] @vtrieu5
+
+**Actions**
+None
+
+**Meeting notes**
+- Planning for testing, only one user story left
+
+***
+
+# 28 MAR 2023
+**Attendees**
+- [x] @harryz6560
+- [x] @lkaijie
+- [x] @MaxxonTan
+- [x] @mrbubbleman
+- [x] @Siddharth-Chhatbar
+- [x] @vtrieu5
+
+**Actions**
+None
+
+**Meeting notes**
+- Planning for testing, only one user story left
+
+***
