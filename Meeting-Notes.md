@@ -127,7 +127,7 @@ None
 None
 
 **Meeting notes**
+- **Can we ask you about helping on intent testing?** Sure, go ahead and message me on Discord if you need further help.
 - Only one user story left!
 - Need to update UML and intent tests
-- **Can we ask you about helping on intent testing?** Sure, go ahead and message me on Discord if you need further help.
 ***
