@@ -88,6 +88,7 @@ None
 - [x] @vtrieu5
 
 **Actions**
+
 None
 
 **Meeting notes**
@@ -105,6 +106,7 @@ None
 - [x] @vtrieu5
 
 **Actions**
+
 None
 
 **Meeting notes**
@@ -122,6 +124,7 @@ None
 - [x] @vtrieu5
 
 **Actions**
+
 None
 
 **Meeting notes**
