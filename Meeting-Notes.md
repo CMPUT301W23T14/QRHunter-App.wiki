@@ -92,7 +92,7 @@ None
 Demo'd project for project part 3. Significant points that were touched on during the demo were logging in as a user for the first time, scanning the QRCode, looking at additional options after scanning (visual representation, photo, etc), looking at elements of the profile page (ex. score), looking at the leaderboard which was ranked via points, and looking at the google map representation for the QRCode.
 
 **Meeting notes**
-- Planning for testing, only one user story left
+- Planning for testing, a few more points needed to be added such as comments, refactoring score, etc.
 
 ***
 
